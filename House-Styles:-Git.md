@@ -7,7 +7,7 @@ Git should be employed whenever work that is being done is going to be shared, e
 ***
 ## Repositories
 + **Principle:** Each repository/repo should cover an entire project, and the name should be descriptive.
-> *e.g. MAT and Academies RAT Single Entity*
+> *e.g. dashboard-hkdistrictcouncillors*
 
 ***
 ## Branches
@@ -22,7 +22,7 @@ Git should be employed whenever work that is being done is going to be shared, e
   - Use hyphens to denote spaces in your branch name
   - Don't include your name on the branch. This is recorded elsewhere by git.
 
-**Note, this is for branches that you are sharing with others. If you are just experimenting on your local machine then feel free to use whatever convention you like. Anything pushed to VSTS must follow these conventions.**
+**Note, this is for branches that you are sharing with others. If you are just experimenting on your local machine then feel free to use whatever convention you like. Anything pushed to GitHub must follow these conventions.**
 
 **Branch Types**
 ```
@@ -52,9 +52,9 @@ E.g. `feature/drill-down`
 ```
 Most commits will be of the form `<type>: <subject>`. For example:
 
-`feat: add option to filter on Local Authority`
-`fix: convert grades to factor for correct ordering`
-`perf: remove all for-loops and replace with vectorised functions`
+`feat: Add option to filter on Local Authority`
+`fix: Convert grades to factor for correct ordering`
+`perf: Remove all for-loops and replace with vectorised functions`
 
 ### <type> (Mandatory)
 + Must take one of the following:
@@ -80,13 +80,13 @@ chore     Changes to build process or auxiliary tools and libraries such as docu
      - Use the imperative, present tense
 
 ### <footer> (Optional)
-+ References any VSTS work items that this commit addresses
++ References any GitHub work items that this commit addresses
 
 Example
 ```
-feat: include observe and handler expressions
+feat: Include observe and handler expressions
 
-key requirement of RAT Transformation project to get drill-down functionality
+key requirement of dashboard project to get drill-down functionality
 
 closes #1234
 ```
@@ -96,9 +96,9 @@ closes #1234
 
 A 'Pull Request' is a request by a developer to have their work (in a branch) **merged** into another branch, usually `master`. For example, when a particular `feature/branch` is complete, it needs to be merged with `master` to allow the other developers to use it.
 
-**Note that a pull request is a VSTS artefact, not a git one!**
+**Note that a pull request is a GitHub artefact, not a git one!**
 
-When you update your branch (by `push`ing your changes to the remote branch on VSTS), you will see you have the option to open a new pull request; this is on the right hand side of the 'Branches' tab, under Code, in VSTS.
+When you update your branch (by `push`ing your changes to the remote branch on GitHub), you will see you have the option to open a new pull request; this is on the right hand side of the 'Branches' tab, under Code, in GitHub.
 
 This brings up a form, asking you for a title, a description, reviewers and linked work items.
 
@@ -122,7 +122,7 @@ Use this field to link any work items from VSTS (e.g. User Stories, Tasks, Featu
 
 ## If you are asked to review a Pull Request
 
-You can look at the `diff` of the code in VSTS (this is where new code appears in green, old deleted code in red) and you can add comments to the `diff` here. You can also (and you should) `clone` the repo (using `git clone '<url>'`) and test it out locally. This also means any further pull requests you are asked to review can simply be pulled from the remote.
+You can look at the `diff` of the code in GitHub (this is where new code appears in green, old deleted code in red) and you can add comments to the `diff` here. You can also (and you should) `clone` the repo (using `git clone '<url>'`) and test it out locally. This also means any further pull requests you are asked to review can simply be pulled from the remote.
 
 You have the option to 'Approve', 'Approve with Suggestions', 'Wait for Author' or 'Reject' a Pull Request. 
 Comments and Suggestions form a thread at the bottom of the Pull Request page.
@@ -138,7 +138,7 @@ To complete a pull request once it has been approved, click the blue 'Complete' 
 ### References
 These guidelines have been influenced by the following sources:
 + [GitHub Git Style Guide](https://github.com/agis/git-style-guide)
-+ [iwisich Git Style Guide](https://gitlab.com/iwisich/git_workflow_example/blob/master/git_style_guide.md)
++ [iwisich Git Style Guide](https://gitlab.com/iwisich/git_workflow_example/blob/master/git_style_guide.md) which was inspired by [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 + [Gravity Department Blog](http://gravitydept.com/blog/devising-a-git-repository-naming-convention)
 + DfE Git Guidelines - [Chris Thom](https://github.com/cwthom)
  
