@@ -29,6 +29,7 @@ Git should be employed whenever work that is being done is going to be shared, e
 Note this is not an exhaustive list:
 
 feature   Additional functionality or features
+devops    Software development/IT operation-related changes
 bugfix    Fixing an error 
 data      Updating data or data connections
 format    Changing the format/layout
