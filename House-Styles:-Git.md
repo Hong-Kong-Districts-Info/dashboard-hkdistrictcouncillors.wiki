@@ -30,9 +30,10 @@ Note this is not an exhaustive list:
 
 feature   Additional functionality or features
 devops    Software development/IT operation-related changes
-bugfix    Fixing an error 
+bugfix    Fixing an error
 data      Updating data or data connections
 format    Changing the format/layout
+document  Create documents for community standards
 
 Any suggestions, let us know!
 ```
