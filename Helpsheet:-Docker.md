@@ -12,6 +12,18 @@ Instructions for including the [renv]() package in the `Dockerfile` so you do no
 Below are some useful, common commands to use with docker:
 
 ```
+# check all Docker images on system
+docker images -a
+
+# remove image
+docker rmi <IMAGE_ID>
+
+# check dangling images that consume disk-space but aren't useful
+docker images -f dangling=true
+
+# remove dangling images
+docker image prune
+
 # check currently running Docker containers
 docker ps
 
@@ -26,5 +38,5 @@ docker stop <CONTAINER ID>
 docker rm <CONTAINER ID>
 ```
 
-Taken from the [Eduonix blog](https://blog.eduonix.com/software-development/learn-stop-kill-clean-docker-containers/).
+Taken from the [Eduonix blog](https://blog.eduonix.com/software-development/learn-stop-kill-clean-docker-containers/) and [DigitalOcean docker cheatsheet](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes#:~:text=Remove%20all%20images,docker%20images%20%2Da).
 
