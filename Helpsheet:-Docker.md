@@ -40,3 +40,25 @@ docker rm <CONTAINER ID>
 
 Taken from the [Eduonix blog](https://blog.eduonix.com/software-development/learn-stop-kill-clean-docker-containers/) and [DigitalOcean docker cheatsheet](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes#:~:text=Remove%20all%20images,docker%20images%20%2Da).
 
+***
+
+# Building Docker images 
+
+If you wish to build the Docker image yourself, please follow the instructions. In the directory where the `Dockerfile` is, execute the following in your command shell (instructions for iOS):
+
+```shell
+
+# build and run Docker container
+docker build -t hkdistrictcouncillors .
+docker run -rm -p 3838:3838 hkdistrictcouncillors
+
+# get your IP address
+ipconfig getifaddr en0
+```
+
+Then, in your web-browser, type in:
+
+```
+http://<your_ip_address>:3838/
+```
+
