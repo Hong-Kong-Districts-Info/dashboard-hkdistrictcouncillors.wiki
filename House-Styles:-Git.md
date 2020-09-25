@@ -88,7 +88,7 @@ Example
 ```
 feat: Include observe and handler expressions
 
-key requirement of dashboard project to get drill-down functionality
+Key requirement of dashboard project to get drill-down functionality.
 
 closes #1234
 ```
@@ -96,7 +96,7 @@ closes #1234
 
 ## Pull Requests
 
-A 'Pull Request' is a request by a developer to have their work (in a branch) **merged** into another branch, usually `master`. For example, when a particular `feature/branch` is complete, it needs to be merged with `master` to allow the other developers to use it.
+A 'Pull Request' is a request by a developer to have their work (in a branch) **merged** into another branch, usually `master`/`main`. For example, when a particular `feature/branch` is complete, it needs to be merged with `master`/`main` to allow the other developers to use it.
 
 **Note that a pull request is a GitHub artefact, not a git one!**
 
@@ -117,10 +117,10 @@ Use this box to describe:
 The *Description* box supports markdown, so use **, # and other markdown tags to format your pull request nicely. It doesn't take long, and it makes it much much easier to read!
 
 ### Reviewers
-Here you should add the AD profiles of any colleagues you want to review your changes. By default it will have the entire team group selected. Going forward, this could include the whole of the Analysis and Modelling area, so it is better to get only those people who are involved with your project/repo to review the code. They will be sent an email to tell them that they have been asked to review a pull request, with a link to the PR in VSTS.
+Here you should add the profiles of any collaborators you want to review your changes. They will be sent an email to tell them that they have been asked to review a pull request, with a link to the PR in GitHub.
 
 ### Linked Work Items
-Use this field to link any work items from VSTS (e.g. User Stories, Tasks, Features, Epics). These will be visible to any reviewers, so they can see the wider context of what you're trying to do. If and when the PR is approved and completed, you will then have the option to automatically close these linked work items, saving time on project management.
+Use this field to link any work items from [Issues](https://github.com/Hong-Kong-Districts-Info/dashboard-hkdistrictcouncillors/issues) (e.g. Feature requests or Bugs). These will be visible to any reviewers, so they can see the wider context of what you're trying to do. If and when the PR is approved and completed, you will then have the option to automatically close these linked work items, saving time on project management.
 
 ## If you are asked to review a Pull Request
 
@@ -142,7 +142,6 @@ These guidelines have been influenced by the following sources:
 + [GitHub Git Style Guide](https://github.com/agis/git-style-guide)
 + [iwisich Git Style Guide](https://gitlab.com/iwisich/git_workflow_example/blob/master/git_style_guide.md) which was inspired by [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 + [Gravity Department Blog](http://gravitydept.com/blog/devising-a-git-repository-naming-convention)
-+ DfE Git Guidelines - [Chris Thom](https://github.com/cwthom)
  
 ***
 
