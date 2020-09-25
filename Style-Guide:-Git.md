@@ -74,7 +74,7 @@ chore     Changes to build process or auxiliary tools and libraries such as docu
 ### <subject> (Mandatory)
 + Should be a succinct description of the change, and follow the conventions below:
     - Use the imperative, present tense. *e.g. 'change', not 'changed' or 'changes'
-    - Don't capitalise the first letter
+    - Capitalise the first letter after `<type>`
     - Don't use full stops
 
 ### <body> (Optional)
