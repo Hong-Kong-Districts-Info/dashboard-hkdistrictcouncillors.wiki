@@ -133,7 +133,7 @@ Comments and Suggestions form a thread at the bottom of the Pull Request page.
 
 To complete a pull request once it has been approved, click the blue 'Complete' button in the top right hand side. This will perform the merge and generate a merge commit, with a link to the PR on the right hand side.
 
-**It is not best practice to perform the merge manually from the command line, as this doesn't create the integrated links within VSTS.**
+**It is not best practice to perform the merge manually from the command line, as this doesn't create the integrated links within GitHub.**
 
 ***
 
