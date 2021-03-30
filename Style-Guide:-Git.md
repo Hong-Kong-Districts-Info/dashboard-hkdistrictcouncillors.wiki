@@ -14,7 +14,7 @@ Git should be employed whenever work that is being done is going to be shared, e
 + **Principle**: Each branch should have a single purpose.
 + **Frequency:** Every time you want to work on part of a project, create a branch for it.
 + **Naming Convention**:
-  - `type/name` - this lets branches of the same type be grouped together in VSTS
+  - `type/name` - this lets branches of the same type be grouped together in GitHub
   - Choose short and descriptive names 
 `feature/b1` is not descriptive
 `feature/branch-to-implement-the-functionality-discussed-on-tuesday` is not short
